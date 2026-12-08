@@ -5,9 +5,9 @@ topics: Alfresco-4
 draft: false
 ---
 
-So far the best example is this page: <http://www.giuseppeurso.eu/en/massive-bulk-import-in-alfresco-using-curl>.
+So far the best example is this page: <http://www.giuseppeurso.eu/en/massive-bulk-import-in-alfresco-using-curl>.
 
-It's using a bulk import *in-place*, which means the files are already stored in the content store in a given directory.  
+It's using a bulk import *in-place*, which means the files are already stored in the content store in a given directory.  
 And then you initiate the process with the following:
 
 {{< highlight bash >}}
