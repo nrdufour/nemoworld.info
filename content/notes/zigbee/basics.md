@@ -2,6 +2,7 @@
 date: 2016-04-11T18:07:04-04:00
 title: Basics
 topics: Zigbee
+draft: false
 ---
 
 As wikipedia states [nicely](https://en.wikipedia.org/wiki/ZigBee), "ZigBee is an IEEE 802.15.4-based specification for a suite of high-level communication protocols used to create personal area networks with small, low-power digital radios."

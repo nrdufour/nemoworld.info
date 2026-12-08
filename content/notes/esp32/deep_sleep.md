@@ -2,6 +2,7 @@
 date: 2020-09-08T07:42:30-04:00
 title: Deep Sleep
 topics: ESP32
+draft: false
 ---
 
 + API: <https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-reference/system/sleep_modes.html>

@@ -7,6 +7,7 @@ started: 2023
 desc: Getting rid of GAFAM and beyond.
 weight: 10
 unmaintained: false
+draft: false
 ---
 
 Ungoogling is the project to get rid of the GAFAM (Google, Amazon, Facebook, Apple, Microsoft) and any platforms and using the following principles:

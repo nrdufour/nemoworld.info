@@ -2,6 +2,7 @@
 date: 2015-12-10T19:00:20-05:00
 title: Import
 topics: Alfresco-4
+draft: false
 ---
 
 So far the best example is this page: <http://www.giuseppeurso.eu/en/massive-bulk-import-in-alfresco-using-curl>.

@@ -2,6 +2,7 @@
 date: 2018-05-30T07:50:30-04:00
 title: Capsule Networks
 topics: Machine Learning
+draft: false
 ---
 
 I've been studying Machine Learning for now a while, and I recently learnt about Capsule Networks after seeing an interview with Geoffrey Hinton by Andrew Ng.

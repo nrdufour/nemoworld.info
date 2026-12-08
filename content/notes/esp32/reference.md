@@ -2,6 +2,7 @@
 date: 2020-09-08T07:32:30-04:00
 title: Reference
 topics: ESP32
+draft: false
 ---
 
 + Main page: <https://www.espressif.com/en/products/socs/esp32>

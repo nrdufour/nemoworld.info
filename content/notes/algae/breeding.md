@@ -3,6 +3,7 @@ date: 2016-04-06T16:37:30-04:00
 title: Breeding
 topics: Algae
 hero: /images/notes/algae/freshwater_algae.jpg
+draft: false
 ---
 
 I've been interested by Algae and plankton for quite some time (whatever for food or fuel), but I never found a good resource.

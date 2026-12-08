@@ -2,6 +2,7 @@
 date: 2015-12-11T11:50:15-05:00
 title: Basics
 topics: SAML
+draft: false
 ---
 
 SAML is a protocol to authenticate a user across several systems/services.

@@ -6,6 +6,7 @@ project_type: Software
 started: 2011
 title: URDF
 unmaintained: true
+draft: false
 ---
 
 URDF is an erlang application providing tools to convert RDF triples back and forth with:

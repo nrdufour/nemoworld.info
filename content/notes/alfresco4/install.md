@@ -2,6 +2,7 @@
 date: 2015-12-10T20:45:39-05:00
 title: Install
 topics: Alfresco-4
+draft: false
 ---
 
 Here are some notes to install Alfresco 4.x and above.

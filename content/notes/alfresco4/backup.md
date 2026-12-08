@@ -2,6 +2,7 @@
 date: 2015-12-10T19:00:20-05:00
 title: Backup
 topics: Alfresco-4
+draft: false
 ---
 
 Another sensitive area for Alfresco: how to properly back it up.

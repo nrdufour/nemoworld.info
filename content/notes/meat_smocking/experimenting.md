@@ -2,6 +2,7 @@
 date: 2018-05-31T08:14:30-04:00
 title: Experimenting
 topics: Meat Smocking
+draft: false
 ---
 
 Going to start experimenting on meat smocking and I found a few things:

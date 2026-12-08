@@ -2,6 +2,7 @@
 date: 2018-05-30T07:34:30-04:00
 title: Spirulina
 topics: Algae
+draft: false
 ---
 
 Quick notes regarding Spirulina, which seems to be an interesting algea to grow, even if it lacks vitamin B12.
