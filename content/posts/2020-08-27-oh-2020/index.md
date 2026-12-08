@@ -2,7 +2,6 @@
 title: "Oh 2020"
 date: 2020-08-27T09:04:15-04:00
 draft: false
-author: "Nicolas Dufour"
 categories:
 - Personal
 - Thoughts

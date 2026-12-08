@@ -2,7 +2,6 @@
 title: "Remarkable Custom Renderer"
 date: 2020-08-28T09:10:21-04:00
 draft: false
-author: "Nicolas Dufour"
 categories:
 - Hardware
 tags:

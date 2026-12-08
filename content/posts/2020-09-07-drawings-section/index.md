@@ -2,7 +2,6 @@
 title: "Drawings Section"
 date: 2020-09-07T10:10:17-04:00
 draft: false
-author: "Nicolas Dufour"
 categories:
 - Site
 tags:
