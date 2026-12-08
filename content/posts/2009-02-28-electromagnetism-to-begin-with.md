@@ -1,6 +1,7 @@
 ---
 date: 2009-02-28T00:00:00Z
 title: Electromagnetism to begin with
+draft: false
 ---
 
 I have been following an excellent course on my iPod in the train about Electromagnetism. The [courseware](http://ocw.mit.edu/OcwWeb/Physics/8-02Electricity-and-MagnetismSpring2002/VideoAndCaptions/index.htm "Electricity and Magnetism") published by MIT is performed by the brilliant [Walter Lewin](http://web.mit.edu/physics/facultyandstaff/faculty/walter_lewin.html "Walter Lewin's Page") during 36 memorable lectures.

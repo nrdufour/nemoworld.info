@@ -1,6 +1,7 @@
 ---
 date: 2026-01-20T10:00:00Z
 title: It Wasn't the Heat
+draft: false
 ---
 
 My Beelink SER5 Max build server would spontaneously reboot whenever it tried to build ARM64 Docker images. Not sometimes, but every time ! The machine would be humming along, QEMU would spin up to emulate ARM64, and then ... nothing. Power cut. Reboot. No warning, no error, no kernel panic. Just gone.

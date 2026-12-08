@@ -1,6 +1,7 @@
 ---
 date: 2022-10-26T00:00:00Z
 title: Astronomy Section
+draft: false
 ---
 
 I've been observing the sky since I was a teen and with various types of telescopes.

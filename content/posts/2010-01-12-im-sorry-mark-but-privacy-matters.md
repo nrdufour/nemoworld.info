@@ -1,6 +1,7 @@
 ---
 date: 2010-01-12T00:00:00Z
 title: I'm sorry Mark but privacy matters
+draft: false
 ---
 
 I have recently read an [article](http://www.eweekeurope.co.uk/news/facebook-s-zuckerberg-questions-privacy-expectations-2983) interviewing the founder of Facebook, Mark Zuckerberg, about privacy and Facebook in which he basically says that privacy is dead and useless for most people.

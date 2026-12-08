@@ -1,6 +1,7 @@
 ---
 date: 2006-04-03T00:00:00Z
 title: Pictures of Sicily
+draft: false
 ---
 
 I found the time to [publish](http://www.flickr.com/photos/57244393@N00/sets/72057594096218657/) my old pictures of Sicily I made in 1992 all around the island.

@@ -1,6 +1,7 @@
 ---
 date: 2015-01-19T09:58:55-05:00
 title: "First step: gathering"
+draft: false
 ---
 
 Time to gather all projects and archives I've been working and try to make a nice list in a dedicated [Projects page](/project/).

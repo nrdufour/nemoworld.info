@@ -1,6 +1,7 @@
 ---
 date: 2024-12-28T15:25:00Z
 title: Ungoogling so far - Part 0
+draft: false
 ---
 
 One year ago, I [mentioned](/posts/2023/12/04/ungoogling/) the fact that Google was becoming a non reliable service, especially YouTube. At the time, it was waging war against adblockers, to the point that the service wouldn't work unless you wait 5 seconds to go anywhere.

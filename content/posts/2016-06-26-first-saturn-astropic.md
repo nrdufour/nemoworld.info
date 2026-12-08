@@ -1,6 +1,7 @@
 ---
 date: 2016-06-26T00:18:21-04:00
 title: First Saturn Astropic
+draft: false
 ---
 
 I've been tinkering with the NexImage camera for a while but never managed to use it correctly.

@@ -1,6 +1,7 @@
 ---
 title: "It's been too long: 2018 reboot"
 date: 2018-03-25T09:54:31-04:00
+draft: false
 ---
 
 Oh hello again my old friend: the **nemoworld site**!

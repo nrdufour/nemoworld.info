@@ -1,6 +1,7 @@
 ---
 date: 2010-06-28T00:00:00Z
 title: Back to the basics
+draft: false
 ---
 
 {{< image src="http://ecx.images-amazon.com/images/I/41WRZZP314L._SL500_AA300_.jpg" alt="The Road To Reality" float="left" >}}

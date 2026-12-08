@@ -1,6 +1,7 @@
 ---
 date: 2024-11-27T14:33:00Z
 title: It has been a while
+draft: false
 ---
 
 Yes, I realized it has been a while since I wrote anything on this space.

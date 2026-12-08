@@ -7,6 +7,7 @@ tags:
 - halloween
 - "2012"
 title: Halloween Spider Progress
+draft: false
 ---
 
 [Halloween Spider project](https://github.com/nrdufour/dropping-spider/) progress:

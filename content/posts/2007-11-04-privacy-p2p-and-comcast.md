@@ -1,6 +1,7 @@
 ---
 date: 2007-11-04T00:00:00Z
 title: Privacy, P2P and Comcast
+draft: false
 ---
 
 For a while, you can read [articles](http://web.archive.org/web/20080206160955/http://www.boingboing.net/2007/10/20/how-the-ap-busted-co.html) talking about Comcast blocking BitTorrent traffic on their network.

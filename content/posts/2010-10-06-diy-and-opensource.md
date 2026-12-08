@@ -1,6 +1,7 @@
 ---
 date: 2010-10-06T00:00:00Z
 title: DIY and Opensource
+draft: false
 ---
 
 I recently stumbled upon an interesting article talking about the [13 open source hardware companies making $1 million or more](http://singularityhub.com/2010/05/10/13-open-source-hardware-companies-making-1-million-or-more-video/) and ended up finding even more.

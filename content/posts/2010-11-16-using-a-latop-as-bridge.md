@@ -1,6 +1,7 @@
 ---
 date: 2010-11-16T00:00:00Z
 title: Using a laptop as bridge
+draft: false
 ---
 
 From time to time you need to reach your network where it's not possible directly (the computer has no wifi card, the driver is missing, etc).

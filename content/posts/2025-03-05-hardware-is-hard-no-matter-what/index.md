@@ -1,6 +1,7 @@
 ---
 date: 2025-03-05T13:42:00Z
 title: Hardware is hard no matter what
+draft: false
 ---
 
 I have an interesting hardware issue I would like to share, because it really shows that hardware is never simple when it breaks. \

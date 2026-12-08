@@ -1,6 +1,7 @@
 ---
 date: 2010-01-15T00:00:00Z
 title: TweetDeck on Ubuntu Karmic 64bit
+draft: false
 ---
 
 Since Karmic is out, I couldn't find a good way to make TweetDeck working.

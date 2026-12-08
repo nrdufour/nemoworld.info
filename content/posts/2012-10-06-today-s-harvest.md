@@ -6,6 +6,7 @@ tags:
 - harvest
 - "2012"
 title: Today's harvest - 2012/10/06
+draft: false
 ---
 
 Today's harvest: A lot of heirloom tomatoes

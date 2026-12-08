@@ -1,6 +1,7 @@
 ---
 date: 2011-09-04T00:00:00Z
 title: How to couple a servo to a photo-resistor on an Arduino board
+draft: false
 ---
 
 After using the great examples provided in the Arduino kit, I decided to create my own circuit (nothing very fancy) by combining 2 examples and see if it's going to work.

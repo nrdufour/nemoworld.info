@@ -1,6 +1,7 @@
 ---
 date: 2016-04-06T20:49:57-04:00
 title: How IoT can betray you
+draft: false
 ---
 
 I recently restored a part of my wireless sensor network, and I'm quite pleased of the current state:

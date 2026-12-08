@@ -1,6 +1,7 @@
 ---
 date: 2014-08-22T16:49:58-05:00
 title: "It's time to start archiving"
+draft: false
 ---
 
 Perhaps it's time to come back to **archiving** as much as I can, and curate information, rather than just letting it go down the drain.

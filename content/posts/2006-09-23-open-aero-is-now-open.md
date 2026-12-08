@@ -1,6 +1,7 @@
 ---
 date: 2006-09-23T00:00:00Z
 title: open-aero.org is now open
+draft: false
 ---
 
 At last !  I have found the time to finish the first step of this project. At least, a first version (0.1 except the mail activation oops !) is online.

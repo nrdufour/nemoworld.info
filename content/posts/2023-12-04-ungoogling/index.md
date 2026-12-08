@@ -2,6 +2,7 @@
 date: 2023-12-04T00:00:00Z
 title: Ungoogling
 slug: ungoogling
+draft: false
 ---
 
 I guess it's time.

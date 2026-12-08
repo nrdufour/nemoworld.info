@@ -1,6 +1,7 @@
 ---
 date: 2006-09-30T00:00:00Z
 title: Welcome to dictatorship of USA
+draft: false
 ---
 
 Yes, it’s a sad day. The congress voted a new law about the so-called notion of “illegal enemy combatant” (which is already a pure stupidity as if USA was in war state .. yeah right) and how justice must be done for them... Now, anyone who provide “material support” (can be anything then) to terrorists or “illegal enemy combatant” can be judge by a new kind of military trial without knowing what are the charges!

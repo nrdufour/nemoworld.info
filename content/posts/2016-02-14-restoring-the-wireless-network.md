@@ -1,6 +1,7 @@
 ---
 date: 2016-02-14T17:41:33-05:00
 title: Restoring the wireless network
+draft: false
 ---
 
 I have been started to slowly try to restore both the wireless network I used to have and most important: the knowledge used to develop/maintain it.

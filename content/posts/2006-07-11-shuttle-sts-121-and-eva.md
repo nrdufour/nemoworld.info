@@ -1,6 +1,7 @@
 ---
 date: 2006-07-11T00:00:00Z
 title: Shuttle STS-121 and EVA
+draft: false
 ---
 
 I was always passionate by astronomy and space exploration. And I'm very happy to see the shuttle going to space again with a dynamic crew.

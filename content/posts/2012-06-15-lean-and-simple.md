@@ -1,6 +1,7 @@
 ---
 date: 2012-06-15T00:00:00Z
 title: Lean & Simple
+draft: false
 ---
 
 After a small but not really conclusive test with more javascript driven pages, I changed the site to be more lean and simple.

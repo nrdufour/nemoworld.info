@@ -1,6 +1,7 @@
 ---
 date: 2008-09-11T00:00:00Z
 title: LHC and... rap!
+draft: false
 ---
 
 Here is as a fun video that a good friend gave me ;)  How to explain the purpose of the LHC in rap style ! Like we say in French: *Tout un poême* ! 

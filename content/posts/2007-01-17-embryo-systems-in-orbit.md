@@ -1,6 +1,7 @@
 ---
 date: 2007-01-17T00:00:00Z
 title: Embryo Systems in orbit
+draft: false
 ---
 
 Ok. I was preparing this for already a moment. And it’s finally here. I just launched the website <http://embryo-systems.info> as the front-end of my project EGS.

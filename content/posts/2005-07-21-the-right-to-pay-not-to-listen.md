@@ -1,6 +1,7 @@
 ---
 date: 2005-07-21T00:00:00Z
 title: The Right to Pay, not to Listen
+draft: false
 ---
 
 We were talking with my girlfriend about to see a movie tonight and we didn’t go. Pretty boring you would say, but the reason is interesting : the price of a single ticket : almost $10 !

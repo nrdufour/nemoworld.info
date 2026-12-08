@@ -1,6 +1,7 @@
 ---
 date: 2008-09-20T00:00:00Z
 title: Pesticides and bee's CCD
+draft: false
 ---
 
 I recently read an article about a study made by a team of researchers from Penn State University showing that beeswax and bees are contaminated by pesticides with a maximum of 31 of them!

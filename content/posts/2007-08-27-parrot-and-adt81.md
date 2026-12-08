@@ -1,6 +1,7 @@
 ---
 date: 2007-08-27T00:00:00Z
 title: Parrot and ADT'81
+draft: false
 ---
 
 I have recently listened a very good interview of Randal Schwartz which is a brilliant figure of the Perl world (Interview: FLOSS weekly 9 with Leo Laporte and Chris DiBona / 2006-07-15 .. so a year ago) in which he was explaining in details the status of Perl and in particular of the project Parrot.
